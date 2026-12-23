@@ -1399,3 +1399,18 @@
     .hero .btn-primary, .hero .btn-secondary{padding:0.9rem 1.25rem; font-size:0.9rem;}
     footer{padding-bottom:5.5rem;}
   }
+
+  /* ===== PRICE LEGEND ===== */
+  .price-legend{
+    display:flex; flex-wrap:wrap; gap:0.7rem; justify-content:center;
+    margin-top:1.9rem;
+  }
+  .price-legend span{
+    display:inline-flex; align-items:center; gap:0.45rem;
+    background:var(--bone); border:1px solid #dccbaa; border-radius:999px;
+    padding:0.5rem 1rem; font-size:0.86rem; color:#4a3c2e;
+    box-shadow:0 4px 10px rgba(74,46,30,0.08);
+  }
+  .price-legend strong{
+    font-family:'Fraunces', serif; color:var(--walnut); font-size:1.05rem;
+  }

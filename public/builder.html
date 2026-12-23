@@ -370,9 +370,17 @@ src="https://www.facebook.com/tr?id=1596056098938861&ev=PageView&noscript=1"
     <div class="panel-drawer side-right" id="panel-order">
       <button class="panel-close" data-close-panel>&times;</button>
       <h2>Order</h2>
+      <div class="panel-section">
+        <h3>Piece type</h3>
+        <div class="stepper" id="kindStepper" data-options="sturdy,light,poker" data-labels="Sturdy stick · $50,Light show piece · $40,Fire poker · $30">
+          <button class="stepper-arrow" data-dir="-1" type="button">&#8592;</button>
+          <div class="stepper-value">Sturdy stick · $50</div>
+          <button class="stepper-arrow" data-dir="1" type="button">&#8594;</button>
+        </div>
+      </div>
       <div class="price-estimate">
         <div class="amount" id="priceEstimate">$50–$60</div>
-        <div class="note">Rough estimate only — final pricing confirmed by email.</div>
+        <div class="note">Rough estimate only — sturdy sticks start at $50, light show pieces at $40, fire pokers at $30. Final pricing confirmed by email.</div>
       </div>
       <div class="builder-actions">
         <button class="btn-primary" id="saveDesignBtn" type="button" style="border:none; cursor:pointer;">Save This Design</button>
@@ -467,6 +475,7 @@ src="https://www.facebook.com/tr?id=1596056098938861&ev=PageView&noscript=1"
     grip: 'none',
     tip: false,
     burnText: '',
+    kind: 'sturdy',
   };
 
   const canvas = document.getElementById('builderCanvas');
@@ -860,6 +869,7 @@ src="https://www.facebook.com/tr?id=1596056098938861&ev=PageView&noscript=1"
   wireStepper('burntStepper', (v) => { state.burnt = v === 'yes'; rebuildStick(); updatePrice(); });
   wireStepper('gripStepper', (v) => { state.grip = v; rebuildStick(); updatePrice(); });
   wireStepper('tipStepper', (v) => { state.tip = v === 'yes'; rebuildStick(); updatePrice(); });
+  wireStepper('kindStepper', (v) => { state.kind = v; updatePrice(); });
 
   document.getElementById('burnText').addEventListener('input', (e) => {
     state.burnText = e.target.value;
@@ -869,8 +879,8 @@ src="https://www.facebook.com/tr?id=1596056098938861&ev=PageView&noscript=1"
 
   // ===== Price estimate =====
   function updatePrice(){
-    let low = 50;
-    let high = 60;
+    let low = state.kind === 'poker' ? 30 : state.kind === 'light' ? 40 : 50;
+    let high = low + 10;
     if (state.length > 60) { low += 5; high += 8; }
     if (state.grip !== 'none'){ low += 6; high += 10; }
     if (state.tip){ low += 5; high += 8; }
