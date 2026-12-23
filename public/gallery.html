@@ -23,6 +23,14 @@ src="https://www.facebook.com/tr?id=1596056098938861&ev=PageView&noscript=1"
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Gallery — Mr Steeeck</title>
 <meta name="description" content="Photo gallery of handmade sticks, staffs, and pokers.">
+<!-- Share preview (Facebook, Messenger, texts) -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mr Steeeck">
+<meta property="og:title" content="Gallery — Mr Steeeck">
+<meta property="og:description" content="Photo gallery of handmade sticks, staffs, and pokers.">
+<meta property="og:url" content="https://steeecks-of-maine.com/gallery.html">
+<meta property="og:image" content="https://steeecks-of-maine.com/images/gallery-hardwood-staff.webp">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://steeecks-of-maine.com/gallery.html">
 <meta name="theme-color" content="#241a13">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
@@ -63,7 +71,7 @@ src="https://www.facebook.com/tr?id=1596056098938861&ev=PageView&noscript=1"
   <div class="section-head">
     <span class="eyebrow">The Work</span>
     <h2>Gallery</h2>
-    <p>A look at real, finished work — not a stock list to browse and buy. Every piece here is either already sold or kept as an example, one-of-a-kind and never remade the same way twice. Want your own? <a href="custom.html" style="color:var(--honey-bright);">Start a custom order</a> and we'll build it just for you.</p>
+    <p>Every piece is made one at a time, so there is no stock. Each one shown here is sold or kept as an example — one of a kind and never remade the same way twice. Want your own? <a href="custom.html" style="color:var(--honey-bright);">Start a custom order</a> and we'll build it just for you.</p>
     <p style="font-size:0.85rem; color:#8a7960; margin-top:0.3rem;">No two are the same, ayuh. That's not a disclaimer, that's the whole point.</p>
   </div>
 
@@ -80,17 +88,12 @@ src="https://www.facebook.com/tr?id=1596056098938861&ev=PageView&noscript=1"
     <button class="btn-primary" id="addItemBtn" type="button">+ Add New Item</button>
   </div>
 
-  <div class="gallery-grid" id="galleryGrid">
-    <div class="gallery-card" data-category="pet">
-      <div class="icon">🐾</div>
-      <div class="label">Photos coming as they're made</div>
-      <div class="sub">Pet-chewable steeecks — new line, still confirming every piece is 100% pet-safe before it ships. More styles posted as they're finished.</div>
-    </div>
-    <div class="gallery-card" data-category="kids-baby">
-      <div class="icon">🧒</div>
-      <div class="label">Photo coming soon</div>
-      <div class="sub">Children's size</div>
-    </div>
+  <div class="gallery-grid" id="galleryGrid"></div>
+  <div id="galleryEmpty" hidden style="max-width:560px; margin:1.5rem auto 0; text-align:center; background:var(--parchment); border:1px solid #d8c6a2; border-radius:10px; padding:1.8rem 1.4rem; color:#4a3a28;">
+    <p style="font-family:'Fraunces', serif; font-size:1.15rem; color:var(--walnut); margin-bottom:0.6rem;">New pieces are on the bench right now.</p>
+    <p style="font-size:0.9rem; line-height:1.5; margin-bottom:1rem;">Every steeeck is one of a kind and made by hand, one at a time. Finished pieces show up here as they are done — or skip the wait and have one made just for you.</p>
+    <a href="custom.html" class="btn-primary">Start a Custom Order</a>
+    <p style="font-size:0.82rem; margin-top:0.9rem;">Want to see new pieces first? Follow along on <a href="https://www.facebook.com/profile.php?id=61594110444942" target="_blank" rel="noopener" style="color:var(--walnut); text-decoration:underline;">Facebook</a>.</p>
   </div>
 </section>
 
@@ -195,7 +198,7 @@ src="https://www.facebook.com/tr?id=1596056098938861&ev=PageView&noscript=1"
 <footer class="bark-bg">
   <div class="wordmark">Mr Steeeck</div>
   <p>Handmade steeecks, staffs &amp; pokers.</p>
-  <p style="font-size:0.78rem; opacity:0.7; margin-top:0.2rem;">One guy, one workshop, zero regrets. Ayuh.</p>
+  <p style="font-size:0.78rem; opacity:0.7; margin-top:0.2rem;">Handmade in Hudson, Maine. One guy, one workshop, zero regrets. Ayuh.</p>
   <p style="margin-top:0.8rem;">
     <a href="https://www.facebook.com/profile.php?id=61594110444942" target="_blank" rel="noopener" style="color:#8f8171; font-size:0.82rem; text-decoration:underline;">Find us on Facebook</a>
     &nbsp;&middot;&nbsp;
@@ -251,6 +254,8 @@ src="https://www.facebook.com/tr?id=1596056098938861&ev=PageView&noscript=1"
       .order('sort_order', { ascending: true });
     if (error){
       console.error('Could not load gallery items', error);
+      const emptyEl = document.getElementById('galleryEmpty');
+      if (emptyEl) emptyEl.hidden = false;
       return;
     }
     galleryItems = data || [];
@@ -269,8 +274,10 @@ src="https://www.facebook.com/tr?id=1596056098938861&ev=PageView&noscript=1"
 
   function renderGallery(){
     const grid = document.getElementById('galleryGrid');
-    // Remove any previously-rendered photo cards (keep the static "coming soon" ones)
+    // Remove any previously-rendered photo cards
     grid.querySelectorAll('.gallery-card.has-photo').forEach(el => el.remove());
+    const emptyEl = document.getElementById('galleryEmpty');
+    if (emptyEl) emptyEl.hidden = galleryItems.length > 0;
 
     galleryItems.forEach(item => {
       const card = document.createElement('div');
@@ -736,6 +743,5 @@ src="https://www.facebook.com/tr?id=1596056098938861&ev=PageView&noscript=1"
 </script>
 <script type="module" src="chat-announcement.js"></script>
 <script type="module" src="chat-widget.js"></script>
-<script type="module" src="ai-chat-widget.js"></script>
 </body>
 </html>

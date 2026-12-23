@@ -20,7 +20,6 @@ src="https://www.facebook.com/tr?id=1596056098938861&ev=PageView&noscript=1"
 <!-- End Meta Pixel Code -->
 
 <meta charset="UTF-8">
-<script src="require-auth.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Stick Builder (Beta) — Mr Steeeck</title>
 <meta name="description" content="An optional 3D preview tool to help you picture your custom steeeck before ordering.">
@@ -395,14 +394,10 @@ src="https://www.facebook.com/tr?id=1596056098938861&ev=PageView&noscript=1"
   let currentUser = null;
 
   supabase.auth.getSession().then(({ data: { session } }) => {
-    if (!session){
-      const here = location.pathname.split('/').pop() || 'index.html';
-      window.location.replace('auth.html?redirect=' + encodeURIComponent(here));
-      return;
-    }
-    currentUser = session.user;
+    currentUser = session ? session.user : null;
     const adminSlot = document.getElementById('navAdminSlot');
     const authSlot = document.getElementById('navAuthSlot');
+    if (!session) return; // guests can use the builder without an account
     if (ADMIN_EMAILS.includes(session.user.email)){
       if (adminSlot) adminSlot.style.display = '';
       authSlot.innerHTML = '<a href="#" id="navLogoutLink">Log Out</a>';
@@ -1036,6 +1031,5 @@ src="https://www.facebook.com/tr?id=1596056098938861&ev=PageView&noscript=1"
 </script>
 <script type="module" src="chat-announcement.js"></script>
 <script type="module" src="chat-widget.js"></script>
-<script type="module" src="ai-chat-widget.js"></script>
 </body>
 </html>

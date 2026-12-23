@@ -107,7 +107,7 @@ document.body.appendChild(bubble);
 
 const notice = document.createElement('div');
 notice.id = 'steeeckChatNotice';
-notice.innerHTML = '\u{1F514} Danny is notified personally';
+notice.innerHTML = '\u{1F4AC} Chat with Danny — we usually reply within a day';
 document.body.appendChild(notice);
 
 const panel = document.createElement('div');

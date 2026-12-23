@@ -20,10 +20,18 @@ src="https://www.facebook.com/tr?id=1596056098938861&ev=PageView&noscript=1"
 <!-- End Meta Pixel Code -->
 
 <meta charset="UTF-8">
-<script src="require-auth.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Order — Mr Steeeck</title>
 <meta name="description" content="Order a custom handmade walking stick, staff, cane, or poker — simple or fully customized.">
+<!-- Share preview (Facebook, Messenger, texts) -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mr Steeeck">
+<meta property="og:title" content="Order — Mr Steeeck">
+<meta property="og:description" content="Order a custom handmade walking stick, staff, cane, or poker — simple or fully customized.">
+<meta property="og:url" content="https://steeecks-of-maine.com/custom.html">
+<meta property="og:image" content="https://steeecks-of-maine.com/images/gallery-hardwood-staff.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://steeecks-of-maine.com/custom.html">
 <meta name="theme-color" content="#241a13">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="stylesheet" href="styles.css">
@@ -57,7 +65,7 @@ src="https://www.facebook.com/tr?id=1596056098938861&ev=PageView&noscript=1"
 <div class="page-header bark-bg">
   <a href="index.html" class="back-btn">&larr; Back to Home</a>
   <h1>Order Your Steeeck</h1>
-  <p>Fill out the form below, or email us directly, ayuh — either way, we'll follow up before anything ships.</p>
+  <p>No account needed, and no payment yet. Fill out the form below or email us — we'll reply with your final price before anything is paid or shipped.</p>
 </div>
 <section class="custom" id="custom">
   <div class="custom-box">
@@ -256,14 +264,22 @@ src="https://www.facebook.com/tr?id=1596056098938861&ev=PageView&noscript=1"
       <a class="email" href="mailto:mainesteeecksupport@gmail.com">mainesteeecksupport@gmail.com</a>
     </p>
 
-    <div class="pay-warning">
-      ⚠️ Confirm your order first (form or email). Orders can stack up, and payments sent before your order is confirmed are <strong>not eligible for a refund</strong>.
+    <div class="order-steps" style="max-width:560px; margin:1.6rem auto 0; background:rgba(250,246,239,0.06); border:1px solid rgba(250,246,239,0.15); border-radius:8px; padding:1.2rem 1.4rem;">
+      <strong style="display:block; color:var(--honey-bright); margin-bottom:0.6rem;">How ordering works</strong>
+      <ol style="margin:0 0 0 1.1rem; padding:0; color:#d8cdbc; font-size:0.9rem; line-height:1.6;">
+        <li>Send the form above. <strong>No account and no payment needed.</strong></li>
+        <li>We reply by email with your final price, wood, and shipping cost. Every piece starts at $50; add-ons, length, and shipping can raise it. Nothing is charged until you approve that price.</li>
+        <li>You say yes, we send payment details, and your piece gets started. Most pieces ship in 1–3 weeks.</li>
+      </ol>
     </div>
-    <p style="text-align:center; font-size:0.82rem; color:#c2b39b; margin-top:0.8rem;">Pricing starts from a base value, not a fixed price tag: every piece starts at just $50 — the same starting price whether it's softwood or hardwood built to hold up to real trail use. From there we talk it through together — size/length, time invested, wood availability, shipping, and any add-ons like a paracord or leather wrap all factor in, and there's real room to work with your budget. Final pricing is always confirmed by email before you pay, and it's a conversation, not a take-it-or-leave-it number.</p>
+
+    <div class="pay-warning" style="background:rgba(224,168,84,0.12); border-color:rgba(224,168,84,0.4); color:#e6d8bf;">
+      💬 <strong>Already agreed on your final price by email?</strong> Then you can pay below. If you have not heard from us yet, wait for our email first — that way the amount is correct.
+    </div>
 
     <label class="pay-confirm">
       <input type="checkbox" id="emailedConfirm">
-      <span>I've already confirmed my order details</span>
+      <span>We've agreed on my final price by email</span>
     </label>
 
     <div class="pay-row locked" id="payRow">
@@ -271,13 +287,13 @@ src="https://www.facebook.com/tr?id=1596056098938861&ev=PageView&noscript=1"
       <a class="pay-btn venmo" href="https://venmo.com/HerDannyBoi" target="_blank" rel="noopener" id="venmoBtn">Pay with Venmo</a>
     </div>
 
-    <p class="custom-note">Sign up or log in to track your order — <a href="auth.html" style="color:var(--honey-bright);">create an account here</a>.</p>
+    <p class="custom-note">Optional: <a href="auth.html" style="color:var(--honey-bright);">create a free account</a> to check your order status later. You do not need one to order.</p>
   </div>
 </section>
 <footer class="bark-bg">
   <div class="wordmark">Mr Steeeck</div>
   <p>Handmade steeecks, staffs &amp; pokers.</p>
-  <p style="font-size:0.78rem; opacity:0.7; margin-top:0.2rem;">One guy, one workshop, zero regrets. Ayuh.</p>
+  <p style="font-size:0.78rem; opacity:0.7; margin-top:0.2rem;">Handmade in Hudson, Maine. One guy, one workshop, zero regrets. Ayuh.</p>
   <p style="margin-top:0.8rem;">
     <a href="https://www.facebook.com/profile.php?id=61594110444942" target="_blank" rel="noopener" style="color:#8f8171; font-size:0.82rem; text-decoration:underline;">Find us on Facebook</a>
     &nbsp;&middot;&nbsp;
@@ -299,11 +315,7 @@ src="https://www.facebook.com/tr?id=1596056098938861&ev=PageView&noscript=1"
   }
 
   supabase.auth.getSession().then(({ data: { session } }) => {
-    if (!session){
-      const here = location.pathname.split('/').pop() || 'index.html';
-      window.location.replace('auth.html?redirect=' + encodeURIComponent(here));
-      return;
-    }
+    // Guests can order without an account. Sign-in is optional, only for order tracking.
     const adminSlot = document.getElementById('navAdminSlot');
     const authSlot = document.getElementById('navAuthSlot');
     if (session && ADMIN_EMAILS.includes(session.user.email)){
@@ -319,7 +331,7 @@ src="https://www.facebook.com/tr?id=1596056098938861&ev=PageView&noscript=1"
     } else if (session){
       if (authSlot) authSlot.innerHTML = '<a href="profile.html">My Profile</a>';
     }
-    checkUnreadMessages(session.user.id);
+    if (session) checkUnreadMessages(session.user.id);
   });
 </script>
 <script type="module">
@@ -519,6 +531,5 @@ src="https://www.facebook.com/tr?id=1596056098938861&ev=PageView&noscript=1"
 </script>
 <script type="module" src="chat-announcement.js"></script>
 <script type="module" src="chat-widget.js"></script>
-<script type="module" src="ai-chat-widget.js"></script>
 </body>
 </html>

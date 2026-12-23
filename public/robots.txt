@@ -1,5 +1,4 @@
 User-agent: *
-Disallow: /custom.html
 Disallow: /builder.html
 Disallow: /profile.html
 Disallow: /admin.html
