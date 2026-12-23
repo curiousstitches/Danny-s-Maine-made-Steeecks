@@ -42,7 +42,7 @@ if (!sessionStorage.getItem('steeeck_chat_announce_dismissed')){
   bar.setAttribute('role', 'region');
   bar.setAttribute('aria-label', 'Shop offer');
   bar.innerHTML = `
-    \u{1F381} <strong>First 5 orders get a free surprise steeeck</strong> \u2014 handmade in Hudson, Maine. Use code <strong>FIRST5</strong> when you order.
+    \u{1F381} <strong>First 5 orders: buy a steeeck, get a free surprise steeeck.</strong> Use code <strong>FIRST5</strong> when you order.
     <a href="custom.html">Start your order &rarr;</a>
     <button id="steeeckAnnounceClose" aria-label="Dismiss">&times;</button>
   `;
