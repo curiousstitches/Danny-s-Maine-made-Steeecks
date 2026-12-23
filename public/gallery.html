@@ -22,14 +22,14 @@ src="https://www.facebook.com/tr?id=1596056098938861&ev=PageView&noscript=1"
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Gallery — Mr Steeeck</title>
-<meta name="description" content="Photo gallery of handmade sticks, staffs, and pokers.">
+<meta name="description" content="Example styles of handmade walking sticks, staffs, and fire pokers from Hudson, Maine. Every piece is made to order.">
 <!-- Share preview (Facebook, Messenger, texts) -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Mr Steeeck">
 <meta property="og:title" content="Gallery — Mr Steeeck">
-<meta property="og:description" content="Photo gallery of handmade sticks, staffs, and pokers.">
+<meta property="og:description" content="Example styles of handmade walking sticks, staffs, and fire pokers from Hudson, Maine. Every piece is made to order.">
 <meta property="og:url" content="https://steeecks-of-maine.com/gallery.html">
-<meta property="og:image" content="https://steeecks-of-maine.com/images/gallery-hardwood-staff.webp">
+<meta property="og:image" content="https://steeecks-of-maine.com/images/example-hardwood-staff.webp">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://steeecks-of-maine.com/gallery.html">
 <meta name="theme-color" content="#241a13">
@@ -65,135 +65,68 @@ src="https://www.facebook.com/tr?id=1596056098938861&ev=PageView&noscript=1"
 <div class="page-header bark-bg">
   <a href="index.html" class="back-btn">&larr; Back to Home</a>
   <h1>Gallery</h1>
-  <p>Real, handmade pieces, ayuh — tap any photo for details.</p>
+  <p>Example styles, ayuh — every piece is made to order and no two are ever the same.</p>
 </div>
 <section class="gallery" id="gallery">
   <div class="section-head">
-    <span class="eyebrow">The Work</span>
-    <h2>Gallery</h2>
-    <p>Every piece is made one at a time, so there is no stock. Each one shown here is sold or kept as an example — one of a kind and never remade the same way twice. Want your own? <a href="custom.html" style="color:var(--honey-bright);">Start a custom order</a> and we'll build it just for you.</p>
-    <p style="font-size:0.85rem; color:#8a7960; margin-top:0.3rem;">No two are the same, ayuh. That's not a disclaimer, that's the whole point.</p>
+    <span class="eyebrow">Example Styles</span>
+    <h2>See the style. Then make it yours.</h2>
+    <p>These photos show the kind of work Danny makes. They are examples, not pieces for sale — there is no stock, because each steeeck is carved one at a time. Pick a style you like, tell us your size and details, and he builds yours from scratch.</p>
+    <p style="font-size:0.88rem; color:#6b5a40; margin-top:0.4rem;">Wood grain, color, shape, and natural marks will vary. No two are alike — that's the whole point.</p>
   </div>
-
-  <div class="gallery-filters" role="tablist" aria-label="Filter gallery">
-    <button class="filter-btn active" data-filter="all">All</button>
-    <button class="filter-btn" data-filter="walking-stick">Walking Sticks</button>
-    <button class="filter-btn" data-filter="staff">Staffs</button>
-    <button class="filter-btn" data-filter="poker">Pokers</button>
-    <button class="filter-btn" data-filter="kids-baby">Kids &amp; Baby</button>
-    <button class="filter-btn" data-filter="pet">Pet-Friendly</button>
+  <div class="gallery-grid">
+    <div class="gallery-card has-photo">
+      <img src="images/example-walking-stick.webp" alt="Example handmade walking steeeck style" loading="lazy">
+      <div class="info">
+        <div class="label">Walking Steeeck</div>
+        <div class="sub">Example style</div>
+        <div class="status priced">Made to order — from $50</div>
+      </div>
+    </div>
+    <div class="gallery-card has-photo">
+      <img src="images/example-hardwood-staff.webp" alt="Example handmade hardwood trail staff style" loading="lazy">
+      <div class="info">
+        <div class="label">Hardwood Staff</div>
+        <div class="sub">Example style</div>
+        <div class="status priced">Made to order — from $50</div>
+      </div>
+    </div>
+    <div class="gallery-card has-photo">
+      <img src="images/example-softwood-staff.webp" alt="Example handmade softwood staff style" loading="lazy">
+      <div class="info">
+        <div class="label">Softwood Staff</div>
+        <div class="sub">Example style</div>
+        <div class="status priced">Made to order — from $40</div>
+      </div>
+    </div>
+    <div class="gallery-card has-photo">
+      <img src="images/example-fire-poker.webp" alt="Example handmade fire poker style" loading="lazy">
+      <div class="info">
+        <div class="label">Fire Poker</div>
+        <div class="sub">Example style</div>
+        <div class="status priced">Made to order — from $30</div>
+      </div>
+    </div>
+    <div class="gallery-card has-photo">
+      <img src="images/example-defense-staff.webp" alt="Example handmade defense staff style" loading="lazy">
+      <div class="info">
+        <div class="label">Defense Staff</div>
+        <div class="sub">Example style</div>
+        <div class="status priced">Made to order — from $50</div>
+      </div>
+    </div>
+    <div class="gallery-card has-photo">
+      <img src="images/example-baby-first.webp" alt="Example handmade baby's first steeeck style" loading="lazy">
+      <div class="info">
+        <div class="label">Baby's First Steeeck</div>
+        <div class="sub">Example style</div>
+        <div class="status priced">Made to order — from $40</div>
+      </div>
+    </div>
   </div>
-
-  <div class="gallery-admin-bar" id="galleryAdminBar" hidden>
-    <button class="btn-primary" id="addItemBtn" type="button">+ Add New Item</button>
-  </div>
-
-  <div class="gallery-grid" id="galleryGrid"></div>
-  <div id="galleryEmpty" hidden style="max-width:560px; margin:1.5rem auto 0; text-align:center; background:var(--parchment); border:1px solid #d8c6a2; border-radius:10px; padding:1.8rem 1.4rem; color:#4a3a28;">
-    <p style="font-family:'Fraunces', serif; font-size:1.15rem; color:var(--walnut); margin-bottom:0.6rem;">New pieces are on the bench right now.</p>
-    <p style="font-size:0.9rem; line-height:1.5; margin-bottom:1rem;">Every steeeck is one of a kind and made by hand, one at a time. Finished pieces show up here as they are done — or skip the wait and have one made just for you.</p>
-    <a href="custom.html" class="btn-primary">Start a Custom Order</a>
-    <p style="font-size:0.82rem; margin-top:0.9rem;">Want to see new pieces first? Follow along on <a href="https://www.facebook.com/profile.php?id=61594110444942" target="_blank" rel="noopener" style="color:var(--walnut); text-decoration:underline;">Facebook</a>.</p>
-  </div>
+  <p style="text-align:center; margin-top:2.2rem;"><a href="custom.html" class="btn-primary">Start Your Steeeck</a></p>
+  <p style="text-align:center; margin-top:0.9rem; font-size:0.86rem; color:#6b5a40;">Prices start at $30. Every piece is fully finished within 2 weeks before it ships. See the <a href="faq.html" style="color:var(--walnut); text-decoration:underline;">FAQ</a> for shipping and details.</p>
 </section>
-
-<!-- Photo detail modal -->
-<div class="modal-overlay" id="modalOverlay" hidden>
-  <div class="modal-frame">
-    <div class="modal-box">
-      <button class="modal-close" id="modalClose" aria-label="Close">&times;</button>
-      <div class="modal-photo">
-        <div class="modal-carousel" id="modalCarousel">
-          <div class="modal-carousel-track" id="modalCarouselTrack"></div>
-          <button class="carousel-arrow prev" id="modalPrev" aria-label="Previous" hidden>&#10094;</button>
-          <button class="carousel-arrow next" id="modalNext" aria-label="Next" hidden>&#10095;</button>
-          <div class="carousel-dots" id="modalDots"></div>
-        </div>
-      </div>
-      <div class="modal-info">
-        <h3 id="modalName">—</h3>
-        <p class="modal-category" id="modalCategory"></p>
-        <p class="modal-desc" id="modalDesc"></p>
-        <div class="modal-status" id="modalStatus"></div><a href="custom.html" class="modal-cta-link" style="display:inline-block; margin-top:0.6rem; color:var(--honey-bright); font-weight:600; text-decoration:none;">Order a piece like this &rarr;</a>
-
-        <div id="modalAdminControls" class="modal-admin" hidden>
-          <div class="admin-divider">Admin — visible only to you</div>
-          <label>Name
-            <input id="editName" type="text">
-          </label>
-          <label>Description
-            <textarea id="editDesc" rows="3"></textarea>
-          </label>
-          <label>Status
-            <select id="editStatus">
-              <option value="not_for_sale">Not for Sale (portfolio piece)</option>
-              <option value="sold">Sold</option>
-            </select>
-          </label>
-          <label id="editPriceWrap" hidden>Price
-            <input id="editPrice" type="text" placeholder="$45">
-          </label>
-          <label>Photos <span id="editPhotoCount" style="font-weight:400; color:#9a8564;"></span>
-            <div id="editPhotoThumbs" class="media-thumbs"></div>
-          </label>
-          <label id="editAddPhotosWrap">Add more photos (up to 5 total)
-            <input id="editAddPhotos" type="file" accept="image/*" multiple>
-          </label>
-          <label>Video <span style="font-weight:400; color:#9a8564;">(one, optional)</span>
-            <div id="editVideoThumb" class="media-thumbs"></div>
-            <input id="editVideoFile" type="file" accept="video/*">
-          </label>
-          <button id="saveItemBtn" class="btn-primary" type="button">Save Changes</button>
-          <div class="msg" id="saveMsg"></div>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- Add new item modal (admin only) -->
-<div class="modal-overlay" id="addModalOverlay" hidden>
-  <div class="modal-frame">
-    <div class="modal-box">
-      <button class="modal-close" id="addModalClose" aria-label="Close">&times;</button>
-      <h3 style="font-family:'Fraunces', serif; color:var(--walnut); margin-bottom:1rem;">Add New Gallery Item</h3>
-      <div class="add-item-form">
-        <label>Photos <span style="font-weight:400; color:#9a8564;">(1 to 5)</span>
-          <input id="newItemFile" type="file" accept="image/*" multiple>
-        </label>
-        <label>Video <span style="font-weight:400; color:#9a8564;">(optional, one)</span>
-          <input id="newItemVideo" type="file" accept="video/*">
-        </label>
-        <label>Name
-          <input id="newItemName" type="text" placeholder="e.g. The Northwind">
-        </label>
-        <label>Category
-          <select id="newItemCategory">
-            <option value="walking-stick">Walking Stick</option>
-            <option value="staff">Staff</option>
-            <option value="poker">Fire Poker</option>
-            <option value="kids-baby">Kids &amp; Baby</option>
-            <option value="pet">Pet-Friendly</option>
-          </select>
-        </label>
-        <label>Description
-          <textarea id="newItemDesc" rows="3" placeholder="A short description of this piece"></textarea>
-        </label>
-        <label>Status
-          <select id="newItemStatus">
-            <option value="not_for_sale">Not for Sale (portfolio piece)</option>
-            <option value="sold">Sold</option>
-          </select>
-        </label>
-        <label id="newItemPriceWrap" hidden>Price
-          <input id="newItemPrice" type="text" placeholder="$45">
-        </label>
-        <button id="createItemBtn" class="btn-primary" type="button">Add to Gallery</button>
-        <div class="msg" id="createMsg"></div>
-      </div>
-    </div>
-  </div>
-</div>
 
 <footer class="bark-bg">
   <div class="wordmark">Mr Steeeck</div>
@@ -205,34 +138,14 @@ src="https://www.facebook.com/tr?id=1596056098938861&ev=PageView&noscript=1"
     <a href="privacy.html" style="color:#8f8171; font-size:0.82rem; text-decoration:underline;">Privacy &amp; Terms</a>
   </p>
 </footer>
-
 <script type="module">
   import { supabase, ADMIN_EMAILS } from './supabase-client.js';
-
-  // Log this visit (fire and forget)
   supabase.from('site_visits').insert({ page: 'gallery' }).then(() => {});
-
-
-  const CATEGORY_LABELS = {
-    'walking-stick': 'Walking Steeeck',
-    'staff': 'Staff',
-    'poker': 'Fire Poker',
-    'kids-baby': 'Kids & Baby',
-    'pet': 'Pet-Friendly'
-  };
-
-  let isAdmin = false;
-  let galleryItems = [];
-  let activeItem = null;
-
-  // --- Nav auth state ---
   supabase.auth.getSession().then(({ data: { session } }) => {
     const adminSlot = document.getElementById('navAdminSlot');
     const authSlot = document.getElementById('navAuthSlot');
     if (session && ADMIN_EMAILS.includes(session.user.email)){
-      isAdmin = true;
       if (adminSlot) adminSlot.style.display = '';
-      document.getElementById('galleryAdminBar').hidden = false;
       if (authSlot){
         authSlot.innerHTML = '<a href="#" id="navLogoutLink">Log Out</a>';
         document.getElementById('navLogoutLink').addEventListener('click', async (e) => {
@@ -244,502 +157,20 @@ src="https://www.facebook.com/tr?id=1596056098938861&ev=PageView&noscript=1"
     } else if (session){
       if (authSlot) authSlot.innerHTML = '<a href="profile.html">My Profile</a>';
     }
-    loadGallery();
   });
-
-  async function loadGallery(){
-    const { data, error } = await supabase
-      .from('gallery_items')
-      .select('*')
-      .order('sort_order', { ascending: true });
-    if (error){
-      console.error('Could not load gallery items', error);
-      const emptyEl = document.getElementById('galleryEmpty');
-      if (emptyEl) emptyEl.hidden = false;
-      return;
-    }
-    galleryItems = data || [];
-    renderGallery();
-  }
-
-  function statusLabel(item){
-    if (item.status === 'sold') return item.price ? 'Sold \u2014 ' + item.price : 'Sold';
-    return 'One of a Kind — Order Yours';
-  }
-
-  function firstPhoto(item){
-    if (item.image_paths && item.image_paths.length) return publicUrlOrPath(item.image_paths[0]);
-    return item.image_path ? publicUrlOrPath(item.image_path) : '';
-  }
-
-  function renderGallery(){
-    const grid = document.getElementById('galleryGrid');
-    // Remove any previously-rendered photo cards
-    grid.querySelectorAll('.gallery-card.has-photo').forEach(el => el.remove());
-    const emptyEl = document.getElementById('galleryEmpty');
-    if (emptyEl) emptyEl.hidden = galleryItems.length > 0;
-
-    galleryItems.forEach(item => {
-      const card = document.createElement('div');
-      card.className = 'gallery-card has-photo';
-      card.dataset.category = item.category;
-      card.dataset.id = item.id;
-      const statusClass = item.status === 'sold' ? 'sold' : 'notforsale';
-      const photoCount = (item.image_paths && item.image_paths.length) || (item.image_path ? 1 : 0);
-      const mediaBadge = (photoCount > 1 || item.video_path)
-        ? `<div class="media-badge">${photoCount > 1 ? `📷 ${photoCount}` : ''}${photoCount > 1 && item.video_path ? ' · ' : ''}${item.video_path ? '🎬' : ''}</div>`
-        : '';
-      card.innerHTML = `
-        <img src="${firstPhoto(item)}" alt="${item.name}" loading="lazy">
-        ${mediaBadge}
-        <div class="info">
-          <div class="label">"${item.name}"</div>
-          <div class="sub">${CATEGORY_LABELS[item.category] || item.category}</div>
-          <div class="status ${statusClass}">${statusLabel(item)}</div>
-        </div>
-      `;
-      card.addEventListener('click', () => openModal(item));
-      grid.prepend(card);
-    });
-
-    setupRevealAndTilt();
-    applyActiveFilter();
-  }
-
-  function applyActiveFilter(){
-    const active = document.querySelector('.filter-btn.active');
-    const filter = active ? active.dataset.filter : 'all';
-    document.querySelectorAll('.gallery-card').forEach(card => {
-      card.hidden = !(filter === 'all' || card.dataset.category === filter);
-    });
-  }
-
-  // --- Filter buttons ---
-  document.querySelectorAll('.filter-btn').forEach(btn => {
-    btn.addEventListener('click', () => {
-      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
-      applyActiveFilter();
-    });
-  });
-
-  // --- Modal ---
-  const overlay = document.getElementById('modalOverlay');
-  const carouselTrack = document.getElementById('modalCarouselTrack');
-  const carouselPrev = document.getElementById('modalPrev');
-  const carouselNext = document.getElementById('modalNext');
-  const carouselDots = document.getElementById('modalDots');
-  const modalName = document.getElementById('modalName');
-  const modalCategory = document.getElementById('modalCategory');
-  const modalDesc = document.getElementById('modalDesc');
-  const modalStatus = document.getElementById('modalStatus');
-  const adminControls = document.getElementById('modalAdminControls');
-  const editName = document.getElementById('editName');
-  const editDesc = document.getElementById('editDesc');
-  const editStatus = document.getElementById('editStatus');
-  const editPrice = document.getElementById('editPrice');
-  const editPriceWrap = document.getElementById('editPriceWrap');
-  const editPhotoCount = document.getElementById('editPhotoCount');
-  const editPhotoThumbs = document.getElementById('editPhotoThumbs');
-  const editAddPhotosWrap = document.getElementById('editAddPhotosWrap');
-  const editAddPhotos = document.getElementById('editAddPhotos');
-  const editVideoThumb = document.getElementById('editVideoThumb');
-  const editVideoFile = document.getElementById('editVideoFile');
-  const saveMsg = document.getElementById('saveMsg');
-
-  let carouselSlides = [];
-  let carouselIndex = 0;
-  let carouselTimer = null;
-  let editPhotosPending = []; // {path, isNew, file}
-
-  function buildSlides(item){
-    const photos = (item.image_paths && item.image_paths.length) ? item.image_paths : (item.image_path ? [item.image_path] : []);
-    const slides = photos.map(p => ({ type: 'image', src: p }));
-    if (item.video_path) slides.push({ type: 'video', src: publicUrlOrPath(item.video_path) });
-    return slides;
-  }
-
-  function publicUrlOrPath(path){
-    // gallery-photos bucket is public; stored paths are already relative site paths for legacy images,
-    // or storage object paths for anything uploaded through the new flow.
-    if (path.startsWith('http') || path.startsWith('images/')) return path;
-    const { data } = supabase.storage.from('gallery-photos').getPublicUrl(path);
-    return data.publicUrl;
-  }
-
-  function stopCarouselAuto(){
-    if (carouselTimer){ clearInterval(carouselTimer); carouselTimer = null; }
-  }
-
-  function startCarouselAuto(){
-    stopCarouselAuto();
-    if (carouselSlides.length > 1){
-      carouselTimer = setInterval(() => {
-        const activeEl = carouselTrack.children[carouselIndex];
-        const activeVideo = activeEl?.querySelector('video');
-        if (activeVideo && !activeVideo.paused) return; // don't cut off a playing video
-        carouselIndex = (carouselIndex + 1) % carouselSlides.length;
-        renderCarousel();
-      }, 3000);
-    }
-  }
-
-  function renderCarousel(){
-    carouselTrack.innerHTML = carouselSlides.map(s =>
-      s.type === 'video'
-        ? `<div class="carousel-slide"><video src="${s.src}" controls playsinline></video></div>`
-        : `<div class="carousel-slide"><img src="${publicUrlOrPath(s.src)}" alt=""></div>`
-    ).join('');
-    carouselTrack.style.transform = `translateX(-${carouselIndex * 100}%)`;
-    const multi = carouselSlides.length > 1;
-    carouselPrev.hidden = !multi;
-    carouselNext.hidden = !multi;
-    carouselDots.hidden = !multi;
-    carouselDots.innerHTML = multi ? carouselSlides.map((_, i) =>
-      `<span class="dot ${i === carouselIndex ? 'active' : ''}" data-i="${i}"></span>`
-    ).join('') : '';
-    carouselDots.querySelectorAll('.dot').forEach(d => {
-      d.addEventListener('click', () => {
-        carouselIndex = parseInt(d.dataset.i);
-        renderCarousel();
-        startCarouselAuto();
+</script>
+<script>
+  window.addEventListener('DOMContentLoaded', () => {
+    const els = document.querySelectorAll('.gallery-card, .section-head');
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    els.forEach(el => el.classList.add('reveal'));
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting){ entry.target.classList.add('revealed'); observer.unobserve(entry.target); }
       });
-    });
-    // pause auto-cycle whenever a video in this carousel is actively playing
-    carouselTrack.querySelectorAll('video').forEach(v => {
-      v.addEventListener('play', stopCarouselAuto);
-      v.addEventListener('pause', startCarouselAuto);
-      v.addEventListener('ended', startCarouselAuto);
-    });
-  }
-
-  carouselPrev.addEventListener('click', () => {
-    carouselIndex = (carouselIndex - 1 + carouselSlides.length) % carouselSlides.length;
-    renderCarousel();
-    startCarouselAuto();
+    }, { threshold: 0.12 });
+    els.forEach(el => observer.observe(el));
   });
-  carouselNext.addEventListener('click', () => {
-    carouselIndex = (carouselIndex + 1) % carouselSlides.length;
-    renderCarousel();
-    startCarouselAuto();
-  });
-  // Note: no pause-on-hover — that caused a stuck-paused bug when a modal opens
-  // directly under a stationary cursor (mouseenter fires, mouseleave never does
-  // since the mouse never actually moves). Pausing during video playback is
-  // handled separately in renderCarousel() and is sufficient.
-
-  function renderEditThumbs(item){
-    const photos = (item.image_paths && item.image_paths.length) ? item.image_paths : (item.image_path ? [item.image_path] : []);
-    editPhotosPending = photos.map(p => ({ path: p, isNew: false, file: null }));
-    drawEditThumbs();
-    editVideoThumb.innerHTML = item.video_path
-      ? `<div class="media-thumb"><video src="${publicUrlOrPath(item.video_path)}" muted></video><button type="button" class="thumb-remove" id="removeVideoBtn">&times;</button></div>`
-      : '<span style="color:#9a8564; font-size:0.85rem;">No video yet</span>';
-    const removeBtn = document.getElementById('removeVideoBtn');
-    if (removeBtn) removeBtn.addEventListener('click', () => { activeItem._videoRemoved = true; editVideoThumb.innerHTML = '<span style="color:#9a8564; font-size:0.85rem;">Will be removed on save</span>'; });
-  }
-
-  function drawEditThumbs(){
-    editPhotoCount.textContent = `(${editPhotosPending.length}/5)`;
-    editPhotoThumbs.innerHTML = editPhotosPending.map((p, i) => `
-      <div class="media-thumb">
-        <img src="${p.isNew ? p.preview : publicUrlOrPath(p.path)}" alt="">
-        <button type="button" class="thumb-remove" data-i="${i}">&times;</button>
-      </div>
-    `).join('');
-    editPhotoThumbs.querySelectorAll('.thumb-remove').forEach(btn => {
-      btn.addEventListener('click', () => {
-        editPhotosPending.splice(parseInt(btn.dataset.i), 1);
-        drawEditThumbs();
-      });
-    });
-    editAddPhotosWrap.hidden = editPhotosPending.length >= 5;
-  }
-
-  editAddPhotos.addEventListener('change', () => {
-    const room = 5 - editPhotosPending.length;
-    const files = Array.from(editAddPhotos.files).slice(0, room);
-    files.forEach(file => {
-      editPhotosPending.push({ path: null, isNew: true, file, preview: URL.createObjectURL(file) });
-    });
-    editAddPhotos.value = '';
-    drawEditThumbs();
-  });
-
-  function openModal(item){
-    activeItem = item;
-    activeItem._videoRemoved = false;
-    carouselSlides = buildSlides(item);
-    carouselIndex = 0;
-    renderCarousel();
-    startCarouselAuto();
-
-    modalName.textContent = `"${item.name}"`;
-    modalCategory.textContent = CATEGORY_LABELS[item.category] || item.category;
-    modalDesc.textContent = item.description || 'No description yet.';
-    modalStatus.textContent = statusLabel(item);
-    modalStatus.className = 'modal-status ' + (item.status === 'sold' ? 'sold' : 'notforsale');
-
-    if (isAdmin){
-      adminControls.hidden = false;
-      editName.value = item.name;
-      editDesc.value = item.description || '';
-      editStatus.value = item.status || 'not_for_sale';
-      editPrice.value = item.price || '';
-      editPriceWrap.hidden = editStatus.value !== 'sold';
-      renderEditThumbs(item);
-      editVideoFile.value = '';
-      saveMsg.textContent = '';
-    } else {
-      adminControls.hidden = true;
-    }
-
-    overlay.hidden = false;
-    document.body.style.overflow = 'hidden';
-  }
-
-  function closeModal(){
-    stopCarouselAuto();
-    overlay.hidden = true;
-    document.body.style.overflow = '';
-    activeItem = null;
-  }
-
-  document.getElementById('modalClose').addEventListener('click', closeModal);
-  overlay.addEventListener('click', (e) => { if (e.target === overlay) closeModal(); });
-  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !overlay.hidden) closeModal(); });
-
-  editStatus.addEventListener('change', () => {
-    editPriceWrap.hidden = editStatus.value !== 'sold';
-  });
-
-  async function resizeImageFile(file, maxDim = 1400, quality = 0.75){
-    if (!file.type.startsWith('image/')) return file; // never touch videos
-    try {
-      const bitmap = await createImageBitmap(file);
-      const { width, height } = bitmap;
-      if (Math.max(width, height) <= maxDim){
-        bitmap.close?.();
-        return file; // already a reasonable size, leave it alone
-      }
-      const scale = maxDim / Math.max(width, height);
-      const targetW = Math.round(width * scale);
-      const targetH = Math.round(height * scale);
-      const canvas = document.createElement('canvas');
-      canvas.width = targetW;
-      canvas.height = targetH;
-      const ctx = canvas.getContext('2d');
-      ctx.drawImage(bitmap, 0, 0, targetW, targetH);
-      bitmap.close?.();
-      const blob = await new Promise(resolve => canvas.toBlob(resolve, 'image/webp', quality));
-      if (!blob) return file; // fallback if the browser can't encode webp
-      return new File([blob], file.name.replace(/\.\w+$/, '.webp'), { type: 'image/webp' });
-    } catch (e) {
-      console.warn('Image resize failed, uploading original file instead', e);
-      return file;
-    }
-  }
-
-  async function uploadGalleryFile(file){
-    const processed = await resizeImageFile(file);
-    const ext = processed.name.split('.').pop();
-    const path = `${Date.now()}-${Math.random().toString(36).slice(2, 8)}.${ext}`;
-    const { error } = await supabase.storage.from('gallery-photos').upload(path, processed, { cacheControl: '3600', upsert: false });
-    if (error) throw error;
-    return path;
-  }
-
-  document.getElementById('saveItemBtn').addEventListener('click', async () => {
-    if (!activeItem) return;
-    if (editPhotosPending.length === 0){
-      saveMsg.textContent = 'Please keep at least 1 photo.';
-      return;
-    }
-    saveMsg.textContent = 'Saving...';
-    try {
-      const finalPaths = [];
-      for (const p of editPhotosPending){
-        if (p.isNew){
-          finalPaths.push(await uploadGalleryFile(p.file));
-        } else {
-          finalPaths.push(p.path);
-        }
-      }
-
-      let videoPath = activeItem.video_path;
-      if (activeItem._videoRemoved) videoPath = null;
-      if (editVideoFile.files[0]){
-        videoPath = await uploadGalleryFile(editVideoFile.files[0]);
-      }
-
-      const updates = {
-        name: editName.value.trim(),
-        description: editDesc.value.trim(),
-        status: editStatus.value,
-        price: editStatus.value === 'sold' ? editPrice.value.trim() : null,
-        image_paths: finalPaths,
-        image_path: finalPaths[0],
-        video_path: videoPath
-      };
-      const { error } = await supabase.from('gallery_items').update(updates).eq('id', activeItem.id);
-      if (error) throw error;
-      Object.assign(activeItem, updates);
-      const idx = galleryItems.findIndex(g => g.id === activeItem.id);
-      if (idx !== -1) galleryItems[idx] = activeItem;
-      saveMsg.textContent = 'Saved!';
-      modalName.textContent = `"${activeItem.name}"`;
-      modalDesc.textContent = activeItem.description || 'No description yet.';
-      modalStatus.textContent = statusLabel(activeItem);
-      carouselSlides = buildSlides(activeItem);
-      carouselIndex = 0;
-      renderCarousel();
-      startCarouselAuto();
-      renderGallery();
-    } catch (err) {
-      console.error(err);
-      saveMsg.textContent = 'Could not save — try again.';
-    }
-  });
-
-  // --- Add New Item (admin only) ---
-  const addOverlay = document.getElementById('addModalOverlay');
-  const addItemBtn = document.getElementById('addItemBtn');
-  const addModalClose = document.getElementById('addModalClose');
-  const newItemFile = document.getElementById('newItemFile');
-  const newItemVideo = document.getElementById('newItemVideo');
-  const newItemName = document.getElementById('newItemName');
-  const newItemCategory = document.getElementById('newItemCategory');
-  const newItemDesc = document.getElementById('newItemDesc');
-  const newItemStatus = document.getElementById('newItemStatus');
-  const newItemPrice = document.getElementById('newItemPrice');
-  const newItemPriceWrap = document.getElementById('newItemPriceWrap');
-  const createItemBtn = document.getElementById('createItemBtn');
-  const createMsg = document.getElementById('createMsg');
-
-  function openAddModal(){
-    newItemFile.value = '';
-    newItemVideo.value = '';
-    newItemName.value = '';
-    newItemCategory.value = 'walking-stick';
-    newItemDesc.value = '';
-    newItemStatus.value = 'not_for_sale';
-    newItemPrice.value = '';
-    newItemPriceWrap.hidden = true;
-    createMsg.textContent = '';
-    addOverlay.hidden = false;
-    document.body.style.overflow = 'hidden';
-  }
-
-  function closeAddModal(){
-    addOverlay.hidden = true;
-    document.body.style.overflow = '';
-  }
-
-  addItemBtn?.addEventListener('click', openAddModal);
-  addModalClose.addEventListener('click', closeAddModal);
-  addOverlay.addEventListener('click', (e) => { if (e.target === addOverlay) closeAddModal(); });
-  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !addOverlay.hidden) closeAddModal(); });
-
-  newItemStatus.addEventListener('change', () => {
-    newItemPriceWrap.hidden = newItemStatus.value !== 'sold';
-  });
-
-  createItemBtn.addEventListener('click', async () => {
-    const files = Array.from(newItemFile.files).slice(0, 5);
-    const name = newItemName.value.trim();
-    if (files.length === 0){
-      createMsg.textContent = 'Please choose at least 1 photo (up to 5).';
-      return;
-    }
-    if (!name){
-      createMsg.textContent = 'Please give it a name.';
-      return;
-    }
-
-    createItemBtn.disabled = true;
-
-    try {
-      createMsg.textContent = `Uploading photo 1 of ${files.length}...`;
-      const imagePaths = [];
-      for (let i = 0; i < files.length; i++){
-        createMsg.textContent = `Uploading photo ${i + 1} of ${files.length}...`;
-        imagePaths.push(await uploadGalleryFile(files[i]));
-      }
-
-      let videoPath = null;
-      if (newItemVideo.files[0]){
-        createMsg.textContent = 'Uploading video...';
-        videoPath = await uploadGalleryFile(newItemVideo.files[0]);
-      }
-
-      createMsg.textContent = 'Saving item...';
-      const maxSort = galleryItems.reduce((max, it) => Math.max(max, it.sort_order || 0), 0);
-
-      const { data: inserted, error: insertError } = await supabase
-        .from('gallery_items')
-        .insert({
-          name,
-          category: newItemCategory.value,
-          image_path: imagePaths[0],
-          image_paths: imagePaths,
-          video_path: videoPath,
-          description: newItemDesc.value.trim(),
-          status: newItemStatus.value,
-          price: newItemStatus.value === 'sold' ? newItemPrice.value.trim() : null,
-          sort_order: maxSort + 1
-        })
-        .select()
-        .single();
-
-      if (insertError) throw insertError;
-
-      galleryItems.push(inserted);
-      renderGallery();
-      createMsg.textContent = 'Added!';
-      setTimeout(closeAddModal, 700);
-    } catch (err) {
-      console.error(err);
-      createMsg.textContent = 'Could not save — try again.';
-    } finally {
-      createItemBtn.disabled = false;
-    }
-  });
-
-  // --- Reveal + tilt (re-run after each render since cards are recreated) ---
-  const revealObserver = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting){
-        entry.target.classList.add('revealed');
-        revealObserver.unobserve(entry.target);
-      }
-    });
-  }, { threshold: 0.15 });
-
-  function setupRevealAndTilt(){
-    const revealEls = document.querySelectorAll('.wood-card, .gallery-card, .process-step, .custom-box, .section-head, .faq-item, .size-table-wrap');
-    revealEls.forEach(el => {
-      if (!el.classList.contains('reveal')){
-        el.classList.add('reveal');
-        revealObserver.observe(el);
-      }
-    });
-
-    if (window.matchMedia('(hover: hover)').matches){
-      document.querySelectorAll('.gallery-card').forEach(card => {
-        if (card.dataset.tiltBound) return;
-        card.dataset.tiltBound = '1';
-        card.addEventListener('mousemove', (e) => {
-          const rect = card.getBoundingClientRect();
-          const x = (e.clientX - rect.left) / rect.width - 0.5;
-          const y = (e.clientY - rect.top) / rect.height - 0.5;
-          card.style.transform = `translateY(-4px) scale(1.02) rotateX(${(-y * 6).toFixed(2)}deg) rotateY(${(x * 6).toFixed(2)}deg)`;
-        });
-        card.addEventListener('mouseleave', () => { card.style.transform = ''; });
-      });
-    }
-  }
-
-  setupRevealAndTilt();
 </script>
 <script type="module" src="chat-announcement.js"></script>
 <script type="module" src="chat-widget.js"></script>

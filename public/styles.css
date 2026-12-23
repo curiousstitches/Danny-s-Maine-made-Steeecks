@@ -1414,3 +1414,13 @@
   .price-legend strong{
     font-family:'Fraunces', serif; color:var(--walnut); font-size:1.05rem;
   }
+
+  /* ===== EXAMPLE PHOTO TAGS ===== */
+  .piece-photo{position:relative;}
+  .example-tag{
+    position:absolute; top:0.7rem; left:0.7rem; z-index:2;
+    background:rgba(36,26,19,0.86); color:#f4e6cd;
+    font-size:0.66rem; letter-spacing:0.14em; text-transform:uppercase;
+    font-weight:700; padding:0.28rem 0.65rem; border-radius:999px;
+    border:1px solid rgba(224,168,84,0.5);
+  }
