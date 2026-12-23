@@ -87,28 +87,35 @@ src="https://www.facebook.com/tr?id=1596056098938861&ev=PageView&noscript=1"
 </script>
 <header class="hero">
   <div class="leaves" id="leaves" aria-hidden="true"></div>
-  <div class="hero-copy">
-    <p class="eyebrow">Steeecks · Staffs · Canes · Pokers — Handmade</p>
-    <h1>Cut from the<br><em>forest floor.</em></h1>
-    <p class="tagline">Hand-carved walking steeecks, staffs, canes, and pokers — made from real hardwood and pine. Sized for adults, kids, pets, and even babies. No two are the same, and every piece is made to order.</p>
-    <p style="margin-top:0.9rem; font-size:0.86rem; color:var(--honey-bright); letter-spacing:0.02em;">Handmade by Danny in Hudson, Maine · 1–3 week turnaround · From $50</p>
-    <div class="cta-row">
-      <a href="custom.html" class="btn-primary">Request a Custom Steeeck</a>
-      <a href="gallery.html" class="btn-secondary">See the Work</a>
+  <div class="hero-inner">
+    <div class="hero-copy">
+      <p class="eyebrow">Steeecks · Staffs · Canes · Pokers — Handmade</p>
+      <h1>Cut from the<br><em>forest floor.</em></h1>
+      <p class="tagline">Hand-carved walking steeecks, staffs, canes, and pokers — made from real hardwood and pine. No two are the same, and every piece is made to order.</p>
+      <div class="hero-badges">
+        <span>🪵 Made in Hudson, Maine</span>
+        <span>⏱️ Ships in 1–3 weeks</span>
+        <span>🏷️ From $50</span>
+      </div>
+      <div class="cta-row">
+        <a href="custom.html" class="btn-primary">Request a Custom Steeeck</a>
+        <a href="gallery.html" class="btn-secondary">See the Work</a>
+      </div>
+      <p class="hero-micro">No account needed · No payment until you approve the price</p>
     </div>
-  </div>
-</header>
-<div class="bark-bg" style="padding-top:1rem;">
-  <div class="tree-showcase">
-    <div class="glow" aria-hidden="true"></div>
-    <svg viewBox="0 0 200 200" aria-hidden="true">
-      <circle class="ring" cx="100" cy="100" r="30"/>
-      <circle class="ring" cx="100" cy="100" r="52"/>
-      <circle class="ring" cx="100" cy="100" r="72"/>
-      <circle class="ring" cx="100" cy="100" r="90"/>
-    </svg>
-    <div class="shop-carousel" id="shopCarousel" role="group" aria-label="Featured pieces for sale">
-      <div class="shop-carousel-circle">
+
+    <div class="hero-showcase">
+      <p class="showcase-eyebrow">Fresh off the bench</p>
+      <div class="tree-showcase">
+        <div class="glow" aria-hidden="true"></div>
+        <svg viewBox="0 0 200 200" aria-hidden="true">
+          <circle class="ring" cx="100" cy="100" r="30"/>
+          <circle class="ring" cx="100" cy="100" r="52"/>
+          <circle class="ring" cx="100" cy="100" r="72"/>
+          <circle class="ring" cx="100" cy="100" r="90"/>
+        </svg>
+        <div class="shop-carousel" id="shopCarousel" role="group" aria-label="Featured finished pieces">
+          <div class="shop-carousel-circle">
       <div class="shop-slide active">
         <img class="slide-photo" src="images/gallery-hardwood-staff.webp" alt="Handmade hardwood trail staff">
         <div class="item-name">Hardwood Trail Staff</div>
@@ -139,22 +146,87 @@ src="https://www.facebook.com/tr?id=1596056098938861&ev=PageView&noscript=1"
         <div class="item-name">Baby's First Steeeck</div>
         <div class="item-price">From $50</div>
       </div>
-      <div class="shop-dots" id="shopDots"></div>
+          <div class="shop-dots" id="shopDots"></div>
+          </div>
+          <button type="button" class="carousel-arrow prev" id="carouselPrev" aria-label="Previous item">&#8249;</button>
+          <button type="button" class="carousel-arrow next" id="carouselNext" aria-label="Next item">&#8250;</button>
+        </div>
       </div>
-      <button type="button" class="carousel-arrow prev" id="carouselPrev" aria-label="Previous item">&#8249;</button>
-      <button type="button" class="carousel-arrow next" id="carouselNext" aria-label="Next item">&#8250;</button>
+      <p class="showcase-note">Real finished pieces. Tap one to start your own &rarr;</p>
     </div>
   </div>
-  <p class="rings-caption">Every steeeck carries the years it took to grow, ayuh.</p>
-  <p class="rings-subcaption" style="padding-bottom:0.6rem; color:var(--honey-bright);">Tap the piece to start your order &rarr;</p>
-  <p class="rings-subcaption" style="padding-bottom:3.5rem; opacity:0.85;">Prices shown are estimates. Final pricing depends on wood type, current availability, and shipping — always confirmed by email before payment.</p>
-</div>
+</header>
 
-<section class="promo-banner bark-bg" style="text-align:center; padding:2.2rem 1.2rem;">
-  <div style="font-size:2.2rem; margin-bottom:0.4rem;">🎁</div>
-  <h2 style="font-family:'Fraunces', serif; color:var(--honey-bright); margin-bottom:0.5rem;">First 5 Orders Get a Free Surprise Steeeck</h2>
-  <p style="max-width:520px; margin:0 auto; opacity:0.9;">Order any piece of your choosing, and if you're one of the first 5 buyers, we'll add a second steeeck of our choosing to your package — completely free, ayuh. Your name goes on our Thank You board below once your order's confirmed.</p>
-  <p style="max-width:520px; margin:0.6rem auto 0; font-size:0.85rem; color:var(--honey-bright);">Use code <strong>FIRST5</strong> when you order. Sending a friend our way? They can use <strong>FRIENDSTEEECK1</strong> for 10% off any one item.</p>
+<section class="pieces" id="pieces">
+  <div class="section-head">
+    <span class="eyebrow">Made to Order · One of a Kind</span>
+    <h2>Pick your piece.</h2>
+    <p>There is no shelf of stock here — every steeeck is carved one at a time. Pick a style and Danny builds yours from scratch.</p>
+  </div>
+  <div class="pieces-grid">
+      <a href="custom.html" class="piece-card">
+        <div class="piece-photo"><img src="images/gallery-walking-stick.webp" alt="Handmade walking steeeck" loading="lazy"></div>
+        <div class="piece-body">
+          <h3>Walking Steeeck</h3>
+          <p>Everyday and trail walking sticks, cut to your height.</p>
+          <span class="piece-cta">From $50 · Order one like it &rarr;</span>
+        </div>
+      </a>
+      <a href="custom.html" class="piece-card">
+        <div class="piece-photo"><img src="images/gallery-hardwood-staff.webp" alt="Handmade hardwood trail staff" loading="lazy"></div>
+        <div class="piece-body">
+          <h3>Hardwood Staff</h3>
+          <p>Dense, heavy hardwood built to last on the mountain.</p>
+          <span class="piece-cta">From $50 · Order one like it &rarr;</span>
+        </div>
+      </a>
+      <a href="custom.html" class="piece-card">
+        <div class="piece-photo"><img src="images/gallery-softwood-staff.webp" alt="Handmade softwood staff" loading="lazy"></div>
+        <div class="piece-body">
+          <h3>Softwood Staff</h3>
+          <p>Lighter and easier to carve, made to show as much as to carry.</p>
+          <span class="piece-cta">From $50 · Order one like it &rarr;</span>
+        </div>
+      </a>
+      <a href="custom.html" class="piece-card">
+        <div class="piece-photo"><img src="images/gallery-fire-poker.webp" alt="Handmade fire poker" loading="lazy"></div>
+        <div class="piece-body">
+          <h3>Fire Poker</h3>
+          <p>For the hearth, the wood stove, and the campfire.</p>
+          <span class="piece-cta">From $50 · Order one like it &rarr;</span>
+        </div>
+      </a>
+      <a href="custom.html" class="piece-card">
+        <div class="piece-photo"><img src="images/gallery-defense-staff.webp" alt="Handmade defense staff" loading="lazy"></div>
+        <div class="piece-body">
+          <h3>Defense Staff</h3>
+          <p>A short, sturdy staff with real heft in hand.</p>
+          <span class="piece-cta">From $50 · Order one like it &rarr;</span>
+        </div>
+      </a>
+      <a href="custom.html" class="piece-card">
+        <div class="piece-photo"><img src="images/gallery-baby-first.webp" alt="Handmade baby's first steeeck" loading="lazy"></div>
+        <div class="piece-body">
+          <h3>Baby's First Steeeck</h3>
+          <p>A little keepsake for the newest one in the family. Display only.</p>
+          <span class="piece-cta">From $50 · Order one like it &rarr;</span>
+        </div>
+      </a>
+  </div>
+  <p class="pieces-more">Need a cane, a kid-size, or a pet-size? <a href="sizing.html">Check the sizing guide</a> or <a href="custom.html">ask for any size</a>.</p>
+</section>
+
+<section class="promo-band bark-bg" id="launch-offer">
+  <div class="promo-band-inner">
+    <span class="promo-flag">🎁 Launch offer</span>
+    <h2>First 5 Orders Get a Free Surprise Steeeck</h2>
+    <p>Order any piece of your choosing. If you're one of the first 5 buyers, we'll add a second steeeck of our choosing to your package — completely free, ayuh. Your name goes on our Thank You board once your order is confirmed.</p>
+    <div class="promo-codes">
+      <div class="promo-code"><strong>FIRST5</strong><span>free surprise steeeck</span></div>
+      <div class="promo-code"><strong>FRIENDSTEEECK1</strong><span>10% off for friends</span></div>
+    </div>
+    <a href="custom.html" class="btn-primary">Claim Your Steeeck</a>
+  </div>
 </section>
 
 <section class="process" id="how-to-order">
@@ -181,6 +253,7 @@ src="https://www.facebook.com/tr?id=1596056098938861&ev=PageView&noscript=1"
     </div>
   </div>
   <p style="text-align:center; margin-top:1.8rem;"><a href="custom.html" class="btn-primary">Start Your Steeeck</a></p>
+  <p class="process-more"><a href="craft.html">See how every piece is made &rarr;</a></p>
 </section>
 
 <section class="explore" id="thankyou-board" hidden>
@@ -315,6 +388,21 @@ src="https://www.facebook.com/tr?id=1596056098938861&ev=PageView&noscript=1"
         leaf.style.fontSize = (0.8 + Math.random() * 0.8) + 'rem';
         leafWrap.appendChild(leaf);
       }
+    }
+
+    // Scroll-reveal: fade and rise cards into view
+    const revealEls = document.querySelectorAll('.piece-card, .promo-band-inner, .process-step, .explore-card, .section-head');
+    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+      revealEls.forEach(el => el.classList.add('reveal'));
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting){
+            entry.target.classList.add('revealed');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+      revealEls.forEach(el => observer.observe(el));
     }
 
     // Live shop carousel: auto-rotates, arrows, and swipe support

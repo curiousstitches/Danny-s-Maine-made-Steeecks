@@ -45,8 +45,8 @@ styleTag.textContent = `
     content:''; position:absolute; right:-5px; top:50%; transform:translateY(-50%);
     border:5px solid transparent; border-left-color:#241a13;
   }
-  @media (max-width:480px){
-    #steeeckChatNotice{font-size:0.66rem; right:80px; padding:0.35rem 0.6rem;}
+  @media (max-width:640px){
+    #steeeckChatNotice{display:none !important;}
   }
   #steeeckChatCategories{padding:1rem; font-size:0.85rem;}
   #steeeckChatCategories p{margin-bottom:0.8rem; line-height:1.4;}

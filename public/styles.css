@@ -1189,3 +1189,213 @@
       background-image:linear-gradient(rgba(250,246,239,0.65), rgba(250,246,239,0.65)), url('images/embers-molten-mobile.webp');
     }
   }
+
+  /* ===== HOMEPAGE REDESIGN: SPLIT HERO + PIECES + PROMO ===== */
+  .hero{
+    min-height:auto; display:block; text-align:left;
+    padding:4.2rem 6vw 4rem;
+  }
+  .hero-inner{
+    position:relative; z-index:2;
+    display:grid; grid-template-columns:minmax(0,1.05fr) minmax(0,0.95fr);
+    gap:3rem; align-items:center;
+    max-width:1180px; margin:0 auto;
+  }
+  .hero-copy{
+    max-width:none; text-align:left;
+    padding:2.8rem 2.6rem;
+    animation:heroRise 0.9s ease both;
+  }
+  .hero p.tagline{
+    max-width:52ch; margin:1.5rem 0 1.5rem;
+    font-size:1.12rem; line-height:1.65;
+  }
+  .hero .cta-row{justify-content:flex-start; margin-top:1.6rem;}
+  .hero-badges{
+    display:flex; flex-wrap:wrap; gap:0.55rem; margin-top:1.4rem;
+  }
+  .hero-badges span{
+    display:inline-flex; align-items:center; gap:0.35rem;
+    font-size:0.78rem; font-weight:600; color:#f4e6cd;
+    background:rgba(224,168,84,0.14);
+    border:1px solid rgba(224,168,84,0.42);
+    padding:0.4rem 0.85rem; border-radius:999px;
+    white-space:nowrap;
+  }
+  .hero-micro{
+    margin-top:1.1rem; font-size:0.8rem; color:#c2b39b; letter-spacing:0.01em;
+  }
+  .hero-showcase{
+    display:flex; flex-direction:column; align-items:center; text-align:center;
+    animation:heroRise 0.9s ease 0.18s both;
+  }
+  .showcase-eyebrow{
+    font-size:0.78rem; letter-spacing:0.2em; text-transform:uppercase;
+    color:var(--honey-bright); font-weight:600; margin-bottom:0.4rem;
+  }
+  .hero-showcase .tree-showcase{min-height:0; padding:0;}
+  .hero-showcase .tree-showcase .glow{
+    width:min(470px, 90vw); height:min(470px, 90vw);
+  }
+  .hero-showcase .tree-showcase svg{width:min(500px, 90vw);}
+  .hero-showcase .shop-carousel{
+    width:min(400px, 78vw); height:min(400px, 78vw);
+    box-shadow:0 24px 50px rgba(0,0,0,0.55);
+    border-radius:50%;
+  }
+  .hero-showcase .shop-carousel-circle{
+    box-shadow:0 22px 46px rgba(0,0,0,0.55), inset 0 0 40px rgba(0,0,0,0.35);
+  }
+  .showcase-note{
+    color:#e0d3bd; font-size:0.86rem; margin-top:0.9rem; max-width:40ch;
+  }
+  @keyframes heroRise{
+    from{opacity:0; transform:translateY(26px);}
+    to{opacity:1; transform:none;}
+  }
+
+  /* Pieces grid */
+  .pieces{background:rgba(250,246,239,0.6);}
+  .pieces-grid{
+    display:grid; grid-template-columns:repeat(auto-fit, minmax(250px, 1fr));
+    gap:1.4rem; max-width:1120px; margin:0 auto;
+  }
+  .piece-card{
+    display:flex; flex-direction:column; text-decoration:none;
+    background:var(--bone); border:1px solid #e3d5ba; border-radius:12px;
+    overflow:hidden; box-shadow:0 10px 24px rgba(74,46,30,0.10);
+    transition:transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+  }
+  .piece-card:hover, .piece-card:focus-visible{
+    transform:translateY(-6px);
+    box-shadow:0 22px 40px rgba(74,46,30,0.24);
+    border-color:var(--honey);
+  }
+  .piece-photo{aspect-ratio:4/3; overflow:hidden; background:#d8c6a2;}
+  .piece-photo img{width:100%; height:100%; object-fit:cover; display:block; transition:transform 0.6s ease;}
+  .piece-card:hover .piece-photo img{transform:scale(1.08);}
+  .piece-body{padding:1.2rem 1.25rem 1.35rem; display:flex; flex-direction:column; gap:0.45rem; flex:1;}
+  .piece-body h3{font-family:'Fraunces', serif; color:var(--walnut); font-size:1.25rem; line-height:1.2;}
+  .piece-body p{color:#5a4a38; font-size:0.92rem; line-height:1.55; flex:1;}
+  .piece-cta{color:#8a5a1e; font-weight:700; font-size:0.85rem; letter-spacing:0.01em;}
+  .pieces-more{text-align:center; margin-top:1.9rem; color:#4a3c2e; font-size:0.95rem;}
+  .pieces-more a{color:var(--walnut); font-weight:600; text-decoration:underline;}
+
+  /* Promo band (launch offer) */
+  .promo-band{
+    position:relative; text-align:center; overflow:hidden;
+    padding:4.4rem 1.4rem; color:var(--bone);
+  }
+  .promo-band::before{
+    content:''; position:absolute; inset:0; pointer-events:none;
+    background:radial-gradient(ellipse 55% 70% at 50% 45%, rgba(224,168,84,0.3), transparent 72%);
+  }
+  .promo-band-inner{position:relative; z-index:1; max-width:700px; margin:0 auto;}
+  .promo-flag{
+    display:inline-block; font-size:0.72rem; letter-spacing:0.16em; text-transform:uppercase;
+    font-weight:700; color:#241a13; background:var(--honey-bright);
+    padding:0.35rem 0.95rem; border-radius:999px; margin-bottom:1rem;
+  }
+  .promo-band h2{
+    font-family:'Fraunces', serif; color:var(--honey-bright);
+    font-size:clamp(1.7rem, 3.6vw, 2.5rem); line-height:1.15; margin-bottom:0.9rem;
+  }
+  .promo-band p{color:#eee3cf; font-size:1.02rem; line-height:1.65;}
+  .promo-codes{
+    display:flex; flex-wrap:wrap; gap:0.8rem; justify-content:center; margin:1.5rem 0 1.8rem;
+  }
+  .promo-code{
+    display:flex; flex-direction:column; align-items:center; gap:0.15rem;
+    padding:0.7rem 1.25rem; border:1px dashed rgba(224,168,84,0.65); border-radius:8px;
+    background:rgba(18,12,8,0.5);
+  }
+  .promo-code strong{
+    font-family:'Courier New', monospace; letter-spacing:0.08em;
+    color:var(--honey-bright); font-size:0.98rem;
+  }
+  .promo-code span{font-size:0.76rem; color:#d8cdbc;}
+
+  /* Process strip on home: readable headings + soft step cards */
+  .process .section-head h2{color:var(--bone);}
+  .process .section-head .eyebrow{color:var(--honey-bright);}
+  .process .section-head p{color:#d8cdbc;}
+  .process .process-step{
+    padding:1.7rem 1.3rem; border-radius:12px;
+    background:rgba(250,246,239,0.06);
+    border:1px solid rgba(224,168,84,0.22);
+    transition:transform 0.25s ease, border-color 0.25s ease, background 0.25s ease;
+  }
+  .process .process-step:hover{
+    transform:translateY(-5px);
+    border-color:rgba(224,168,84,0.6);
+    background:rgba(250,246,239,0.1);
+  }
+  .process .process-step .num{font-size:1.5rem; opacity:0.95;}
+  .process .process-step h3{font-size:1.2rem;}
+  .process .process-step p{color:#d8cdbc;}
+  .process-more{text-align:center; margin-top:1.3rem; font-size:0.9rem;}
+  .process-more a{color:var(--honey-bright); text-decoration:underline;}
+
+  @media (max-width:900px){
+    .hero{padding:3rem 5vw 3rem;}
+    .hero-inner{grid-template-columns:1fr; gap:2.4rem;}
+    .hero-copy{text-align:center; padding:2.2rem 1.4rem;}
+    .hero p.tagline{margin-left:auto; margin-right:auto; font-size:1.05rem;}
+    .hero .cta-row{justify-content:center;}
+    .hero-badges{justify-content:center;}
+    .hero-showcase .shop-carousel{width:min(320px, 76vw); height:min(320px, 76vw);}
+    .hero-showcase .tree-showcase svg{width:min(390px, 88vw);}
+    .hero-showcase .tree-showcase .glow{width:min(360px, 86vw); height:min(360px, 86vw);}
+    .promo-band{padding:3.4rem 1.2rem;}
+  }
+  @media (prefers-reduced-motion: reduce){
+    .hero-copy, .hero-showcase{animation:none;}
+    .piece-card, .piece-photo img, .process .process-step{transition:none;}
+  }
+
+  /* ===== POLISH PASS ===== */
+  .pieces-grid{grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); max-width:1040px;}
+  .explore-grid{max-width:760px;}
+  footer.bark-bg{
+    background-image:
+      linear-gradient(rgba(15,10,7,0.84), rgba(15,10,7,0.84)),
+      url('images/bg-birch-fire.webp');
+  }
+  footer{color:#e3d7c2;}
+  footer a{color:#f0e2c6 !important;}
+  @media (max-width:600px){
+    footer.bark-bg{
+      background-image:
+        linear-gradient(rgba(15,10,7,0.84), rgba(15,10,7,0.84)),
+        url('images/bg-birch-fire-mobile.webp');
+    }
+  }
+  .shop-slide.active .slide-photo{animation:slideKenBurns 8s ease-out both;}
+  @keyframes slideKenBurns{
+    from{transform:scale(1.02);}
+    to{transform:scale(1.12);}
+  }
+  @keyframes pageHeaderIn{
+    from{opacity:0; transform:translateY(14px);}
+    to{opacity:1; transform:none;}
+  }
+  .page-header h1{animation:pageHeaderIn 0.7s ease both;}
+  .page-header p{animation:pageHeaderIn 0.7s ease 0.1s both;}
+  .promo-flag{animation:flagGlow 2.8s ease-in-out infinite;}
+  @keyframes flagGlow{
+    0%, 100%{box-shadow:0 0 0 0 rgba(224,168,84,0.45);}
+    50%{box-shadow:0 0 0 8px rgba(224,168,84,0);}
+  }
+  @media (prefers-reduced-motion: reduce){
+    .shop-slide.active .slide-photo{animation:none;}
+    .page-header h1, .page-header p{animation:none;}
+    .promo-flag{animation:none;}
+  }
+
+  /* ===== POLISH PASS 2 ===== */
+  .custom .form-field p{color:#d2c1a6 !important;}
+  @media (max-width:600px){
+    .hero .cta-row{gap:0.7rem;}
+    .hero .btn-primary, .hero .btn-secondary{padding:0.9rem 1.25rem; font-size:0.9rem;}
+    footer{padding-bottom:5.5rem;}
+  }
