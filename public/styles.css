@@ -1424,3 +1424,25 @@
     font-weight:700; padding:0.28rem 0.65rem; border-radius:999px;
     border:1px solid rgba(224,168,84,0.5);
   }
+
+/* SHARE BAR */
+.share-bar{
+  max-width:760px; margin:0 auto; padding:0.4rem 1.2rem 2.6rem; text-align:center;
+}
+.share-title{
+  font-size:0.95rem; font-weight:600; color:var(--walnut); margin-bottom:0.8rem;
+}
+.share-btns{
+  display:flex; flex-wrap:wrap; gap:0.6rem; justify-content:center;
+}
+.share-btn{
+  display:inline-flex; align-items:center; justify-content:center; min-height:44px;
+  padding:0.6rem 1.15rem; border-radius:999px;
+  font-family:inherit; font-size:0.86rem; font-weight:600; line-height:1;
+  border:1px solid rgba(74,46,30,0.25); background:#fff; color:var(--walnut);
+  cursor:pointer; text-decoration:none;
+  transition:transform 0.15s ease, background 0.15s ease;
+}
+.share-btn:hover{ transform:translateY(-2px); background:var(--bone); }
+.share-btn.fb{ background:#1877f2; border-color:#1877f2; color:#fff; }
+.share-btn.fb:hover{ background:#1466d1; }
